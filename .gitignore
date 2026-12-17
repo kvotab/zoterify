@@ -1,0 +1,8 @@
+.DS_Store
+*.code-workspace
+zoterify/tests/node_modules/
+zoterify/tests/package*.json
+
+# Python bytecode, produced whenever a test imports a helper as a module
+__pycache__/
+*.pyc
